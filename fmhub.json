@@ -1,0 +1,14 @@
+{
+  "what": "An 8-track groovebox with 26 engines (25 synthesized in code, plus SAMPLE), any engine on any track. 32-step sequencer, 16 patterns, locks, conditions, ratchets, arpeggiator, strummed chords, ADSR. 16 tempo-synced FX, 8-channel USB audio, MIDI in and out. Menus in English, Spanish or Portuguese.",
+  "author": "fantasmogenesis",
+  "kinds": [
+    "groove"
+  ],
+  "play": "https://fantasmogenesis.art/fm1/caja",
+  "editor": "https://fantasmogenesis.art/fm1/estacion",
+  "cheat": "https://fantasmogenesis.art/fm1/guia",
+  "image": "docs/card.png",
+  "color": "#B6FF3B",
+  "sounds": "own: textures synthesized in code or recorded by fantasmogenesis; the Felucca base adds CC0 samples from Versilian Studios VSCO (vendor/Felucca/assets/samples-cc0)",
+  "verify": "hub-0e48cee6"
+}
